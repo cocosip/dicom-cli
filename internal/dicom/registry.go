@@ -5,8 +5,8 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/cocosip/go-dicom/pkg/dicom/codec"
 	"github.com/cocosip/go-dicom/pkg/dicom/transfer"
-	"github.com/cocosip/go-dicom/pkg/imaging/codec"
 )
 
 // CodecFormat describes a transfer syntax that the running binary can use.

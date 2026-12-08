@@ -3,8 +3,8 @@ package main
 import (
 	"testing"
 
+	"github.com/cocosip/go-dicom/pkg/dicom/codec"
 	"github.com/cocosip/go-dicom/pkg/dicom/transfer"
-	"github.com/cocosip/go-dicom/pkg/imaging/codec"
 )
 
 func TestRuntimeRegistersCompressedCodecs(t *testing.T) {

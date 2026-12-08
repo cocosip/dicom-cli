@@ -14,16 +14,16 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/cocosip/go-dicom/pkg/dicom/codec"
 	"github.com/cocosip/go-dicom/pkg/dicom/dataset"
+	"github.com/cocosip/go-dicom/pkg/dicom/pixel"
 	"github.com/cocosip/go-dicom/pkg/dicom/serialization"
 	"github.com/cocosip/go-dicom/pkg/dicom/tag"
-	dicomtranscode "github.com/cocosip/go-dicom/pkg/dicom/transcode"
 	"github.com/cocosip/go-dicom/pkg/dicom/transfer"
-	"github.com/cocosip/go-dicom/pkg/imaging/codec"
 	"github.com/cocosip/go-dicom/pkg/imaging/colorconv"
-	"github.com/cocosip/go-dicom/pkg/imaging/pixel"
 	"github.com/cocosip/go-dicom/pkg/imaging/pixeldata"
 	"github.com/cocosip/go-dicom/pkg/imaging/render"
+	dicomtranscode "github.com/cocosip/go-dicom/pkg/imaging/transcode"
 )
 
 // ImageFormat is an image format supported by DICOM frame export.
